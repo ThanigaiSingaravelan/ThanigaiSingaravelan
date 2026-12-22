@@ -1,74 +1,57 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=AI+Engineer+%7C+LLM+Systems;Agents%2C+RAG+and+MCP;Building+AI+that+businesses+actually+use" alt="Typing intro" /></a>
+# Thanigai Singaravelan Senthil Kumar
 
-<a href="https://linkedin.com/in/than-tsv"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:thanigaisinga@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Based_in-UK-1F3864?style=for-the-badge" alt="Based in the UK and India" />
+**AI Engineer** &nbsp;·&nbsp; LLM systems, agents, RAG and MCP
+
+I build LLM systems from start to finish and fit them into real business work.
+
+<a href="https://linkedin.com/in/than-tsv"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:thanigaisinga@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/UK_%26_India-2F81F7?style=for-the-badge" alt="UK and India" />
 
 </div>
 
----
+<br />
 
-### About me
+**Now** &nbsp;·&nbsp; Building agents, MCP tools and evaluation for ThanSence<br />
+**Before** &nbsp;·&nbsp; Forecasting models for supply-chain clients at Tata Consultancy Services<br />
+**Studied** &nbsp;·&nbsp; MSc Artificial Intelligence, Distinction, De Montfort University
 
-Forward Deployed Engineer | AI engineer. I build LLM systems end to end and put them into real business workflows.
+<br />
 
-- 🎓 MSc in Artificial Intelligence (Distinction), De Montfort University
-- 🎓 B Tech in Information Technology (IT)
-- 💼 Tata Consultancy Services building forecasting models for supply-chain clients with ML and CI/CD
-- 🔧 Right now: building agents, MCP tools and evaluation for ThanSence
+## Projects
 
----
+### 🏪 ThanSence
 
-### Projects
+A back office for UK businesses. It started with fuel stations and now covers shops, cafés, hotels and clinics too. Staff enter the day's figures, managers check and lock them, and an AI assistant called Wyse answers questions from that data.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **Any model:** seven LLM providers behind one interface, including local models through Ollama
+- **Private by design:** in hybrid mode, pay and personal questions stay on the local model and never reach a cloud API
+- **People stay in charge:** Wyse can fill in a sheet or log a shift, but only after someone confirms
+- **MCP server:** 22 tools that let Claude work with a store's data
+- **Multi-agent runs:** router, supervisor and hierarchy patterns, with a cap on model calls
+- **Forecasting:** five demand models, back-tested and picked by accuracy
+- **Tested and deployed:** an evaluation script that includes requests Wyse must refuse, with CI/CD to Google Cloud Run
 
-#### 🏪 ThanSence
-<img src="https://img.shields.io/badge/Private_repo-demo_on_request-6E7781?style=flat-square" alt="Private repo" />
+`Python` `Flask` `Claude` `Ollama` `MCP` `GCP` &nbsp;·&nbsp; [Ask for a demo](mailto:thanigaisinga@gmail.com)
 
-A back office for UK businesses, from fuel stations and shops to hotels and clinics. Its AI assistant, Wyse, works across seven LLM providers, keeps personal data on a local model, and only acts after a person confirms. It also has an MCP server and an evaluation harness, and runs on Google Cloud Run.
+### 🎬 LLAMAREC
 
-`Python` `Flask` `Claude` `Ollama` `MCP` `GCP`
+My MSc dissertation, marked at 85%. It uses what someone likes in one area to suggest things in another, across books, films, TV and music.
 
-</td>
-<td width="50%" valign="top">
+- **Runs locally:** Llama 3 (8B and 70B) through Ollama, which keeps user data private
+- **Compares methods:** standard, few-shot and chain-of-thought prompting against RAG
+- **New and returning users:** tests both, since recommending to someone with no history is the harder problem
+- **Real data:** user histories built from large Amazon review datasets
+- **Repeatable results:** an evaluation framework I wrote in Python
 
-#### 🎬 [LLAMAREC](https://github.com/ThanigaiSingaravelan/llamrec)
-<img src="https://img.shields.io/badge/MSc_dissertation-85%25-2EA043?style=flat-square" alt="MSc dissertation 85%" />
+`Python` `Llama 3` `RAG` `Pandas` &nbsp;·&nbsp; [View the code](https://github.com/ThanigaiSingaravelan/llamrec)
 
-A cross-domain recommender for books, films, TV and music, built on Llama 3 running locally. It compares few-shot, chain-of-thought and RAG prompting for new and returning users.
-
-`Python` `Llama 3` `RAG` `Pandas`
-
-</td>
-</tr>
-</table>
-
----
-
-### Tools I use
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,flask,js,docker,gcp,azure,sqlite,linux,git&perline=10" alt="Skills" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/RAG-5A4FCF?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Multi--agent_systems-8250DF?style=flat-square" alt="Multi-agent systems" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-</p>
-
----
+<br />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThanigaiSingaravelan&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,flask,js,docker,gcp,azure,sqlite,linux,git" alt="Python, PyTorch, Flask, JavaScript, Docker, Google Cloud, Azure, SQLite, Linux, Git" />
 
 </div>
